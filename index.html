@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ian & Ianna | March 8, 2027</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F9F8F6;--fg:#1A1A1A;--gold:#C5A059}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:'Inter',sans-serif;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif}
+.btn{border:1px solid;padding:1rem 2.5rem;font-size:11px;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;transition:all 0.5s;display:inline-block}
+.btn:hover{background:var(--fg);color:var(--bg)}
+.btn-light{border-color:rgba(249,248,246,0.3);color:var(--bg)}
+.btn-light:hover{background:var(--bg);color:var(--fg)}
+.fade{animation:fade 2s ease-out forwards}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.audio-btn{position:fixed;bottom:2rem;left:2rem;z-index:50;display:flex;align-items:center;gap:0.75rem;cursor:pointer;background:none;border:none;color:var(--fg)}
+.audio-dot{width:2.5rem;height:2.5rem;border-radius:50%;border:1px solid rgba(26,26,26,0.2);display:flex;align-items:center;justify-content:center;backdrop-filter:blur(8px);background:rgba(249,248,246,0.6)}
+.bars{display:flex;align-items:flex-end;gap:2px;height:1rem}
+.bar{width:2px;background:rgba(26,26,26,0.6);border-radius:1px;animation:pulse 0.8s infinite}
+@keyframes pulse{0%,100%{height:4px}50%{height:14px}}
+</style>
+</head>
+<body>
+
+<button class="audio-btn" onclick="toggleMusic()">
+<div class="audio-dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path id="soundWave" d="M15.54 8.46a5 5 0 0 1 0 7.07" style="display:none"/></svg></div>
+<div id="bars" class="bars" style="display:none"><div class="bar" style="animation-delay:0.1s"></div><div class="bar" style="animation-delay:0.3s"></div><div class="bar" style="animation-delay:0.2s"></div><div class="bar" style="animation-delay:0.4s"></div></div>
+</button>
+<audio id="music" loop src="https://media.base44.com/files/public/user_6a108156f54a7eb58d9c2247/f4ef615c8_ChristinaPerri-AThousandYearsPianoCoverwithStringswithLyricsPIANOSHEET.mp3"></audio>
+
+<section style="position:relative;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden">
+<div style="position:absolute;inset:0"><img src="https://media.base44.com/images/public/user_6a108156f54a7eb58d9c2247/adae055a9_644195437_2394546677638063_6878803235061388353_n.jpg" alt="Wedding" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.55) grayscale(0.2)"></div>
+<div class="fade" style="position:relative;z-index:10;text-align:center;color:white;padding:0 1.5rem">
+<p style="text-transform:uppercase;letter-spacing:0.4em;font-size:11px;margin-bottom:1.5rem;font-weight:300">In the Presence of Love</p><p class="serif" style="font-size:clamp(1.5rem,4vw,2.5rem);letter-spacing:0.15em;font-style:italic;margin-bottom:0.75rem">Ian & Ianna</p>
+<h1 style="font-size:clamp(3.5rem,10vw,8rem);font-weight:300;font-style:italic;margin-bottom:2rem;line-height:1">Eternity Begins</h1>
+<div style="display:flex;align-items:center;justify-content:center;gap:1.5rem">
+<span style="height:0.5px;width:3rem;background:rgba(255,255,255,0.4)"></span>
+<p class="serif" style="font-size:clamp(1rem,3vw,1.5rem);letter-spacing:0.2em">MARCH 08, 2027</p>
+<span style="height:0.5px;width:3rem;background:rgba(255,255,255,0.4)"></span>
+</div>
+</div>
+</section>
+
+<section style="padding:8rem 2rem">
+<div style="max-width:72rem;margin:0 auto;display:grid;grid-template-columns:1fr;gap:4rem;align-items:center">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:4rem;align-items:center">
+<div>
+<p style="font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:rgba(26,26,26,0.4);margin-bottom:1.5rem">Our Journey</p>
+<h2 class="serif" style="font-size:clamp(2rem,5vw,3rem);line-height:1.2;margin-bottom:2rem">A Celebration of Curated Moments.</h2>
+<p style="font-size:1rem;line-height:1.8;color:rgba(26,26,26,0.6);font-weight:300">We invite you to join us on the journey of a lifetime. A day designed with intention, surrounded by the people who have shaped our story.</p>
+</div>
+<div style="display:flex;justify-content:flex-end"><img src="https://media.base44.com/images/public/user_6a108156f54a7eb58d9c2247/2a4d781a4_Unknown.jpg" alt="Couple" style="width:100%;max-width:32rem;height:65vh;object-fit:cover"></div>
+</div>
+</div>
+</section>
+
+<section style="padding:8rem 2rem">
+<div style="text-align:center;margin-bottom:5rem">
+<p style="font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:rgba(26,26,26,0.4);margin-bottom:1rem">Glimpses</p>
+<h2 class="serif" style="font-size:clamp(2rem,5vw,3rem);font-style:italic;font-weight:300">The In-Between Moments</h2>
+</div>
+<div style="max-width:72rem;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem">
+<img src="https://media.base44.com/images/public/user_6a108156f54a7eb58d9c2247/9eaa8ecec_Unknown-3.jpg" alt="Gallery" style="width:100%;height:50vh;object-fit:cover">
+<img src="https://media.base44.com/images/public/user_6a108156f54a7eb58d9c2247/20e90d1a7_Unknown-2.jpg" alt="Gallery" style="width:100%;height:50vh;object-fit:cover;margin-top:3rem">
+<img src="https://media.base44.com/images/public/user_6a108156f54a7eb58d9c2247/2a4d781a4_Unknown.jpg" alt="Gallery" style="width:100%;height:50vh;object-fit:cover">
+</div>
+</section>
+
+<section style="padding:8rem 2rem;background:var(--fg);color:var(--bg);text-align:center">
+<div style="max-width:48rem;margin:0 auto">
+<p style="font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:rgba(249,248,246,0.4);margin-bottom:1.5rem">The Sacred Space</p>
+<h2 class="serif" style="font-size:clamp(2.5rem,6vw,3.5rem);font-style:italic;font-weight:300;margin-bottom:4rem">Where We Become One</h2>
+<div id="countdown" style="display:flex;justify-content:center;gap:3rem;margin-bottom:5rem"></div>
+<p style="font-size:13px;letter-spacing:0.1em;color:rgba(249,248,246,0.5);margin-bottom:2rem">March 8, 2027</p>
+<a href="https://maps.app.goo.gl/fzF3muwEkuyDcJ4p7" target="_blank" class="btn btn-light">Guide My Path to the Venue</a>
+</div>
+</section>
+
+<section style="padding:8rem 2rem;text-align:center">
+<p style="font-size:10px;letter-spacing:0.4em;text-transform:uppercase;color:rgba(26,26,26,0.4);margin-bottom:1.5rem">The Guest List</p>
+<h2 class="serif" style="font-size:clamp(2.5rem,6vw,3.5rem);font-style:italic;font-weight:300;margin-bottom:1.5rem">Will You Join Us?</h2>
+<p class="serif" style="font-size:1.1rem;color:rgba(26,26,26,0.5);letter-spacing:0.05em;margin-bottom:4rem">Kindly respond by February 1st, 2027</p>
+<button class="btn" onclick="document.getElementById('rsvpModal').style.display='flex'">Digital RSVP</button>
+</section>
+
+<div id="rsvpModal" style="display:none;position:fixed;inset:0;z-index:100;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);backdrop-filter:blur(4px)" onclick="if(event.target===this)this.style.display='none'">
+<div style="background:var(--bg);padding:3rem;max-width:28rem;width:90%;position:relative">
+<h3 class="serif" style="font-size:1.5rem;text-align:center;margin-bottom:2rem;font-weight:300">Your Response</h3>
+<div id="rsvpForm">
+<input id="rName" placeholder="Full Name" required style="width:100%;padding:0.75rem;border:1px solid rgba(26,26,26,0.15);background:transparent;margin-bottom:1rem;font-size:14px">
+<input id="rEmail" placeholder="Email (optional)" type="email" style="width:100%;padding:0.75rem;border:1px solid rgba(26,26,26,0.15);background:transparent;margin-bottom:1rem;font-size:14px">
+<select id="rAttend" style="width:100%;padding:0.75rem;border:1px solid rgba(26,26,26,0.15);background:transparent;margin-bottom:1rem;font-size:14px">
+<option value="">Your Response</option>
+<option>Joyfully Accepts</option>
+<option>Regretfully Declines</option>
+</select>
+<input id="rGuests" type="number" min="1" max="10" value="1" placeholder="Number of Guests" style="width:100%;padding:0.75rem;border:1px solid rgba(26,26,26,0.15);background:transparent;margin-bottom:1rem;font-size:14px">
+<textarea id="rNotes" placeholder="Notes for the Couple (optional)" rows="3" style="width:100%;padding:0.75rem;border:1px solid rgba(26,26,26,0.15);background:transparent;margin-bottom:1.5rem;font-size:14px;resize:vertical"></textarea>
+<button class="btn" style="width:100%;text-align:center" onclick="submitRSVP()">Send Response</button>
+</div>
+<div id="rsvpThanks" style="display:none;text-align:center;padding:3rem 0">
+<p class="serif" style="font-size:1.25rem">Thank you for your response.</p>
+<p style="font-size:13px;color:rgba(26,26,26,0.5);margin-top:0.5rem">We look forward to celebrating with you.</p>
+</div>
+</div>
+</div>
+
+<footer style="padding:4rem 2rem;text-align:center;border-top:1px solid rgba(26,26,26,0.1)">
+<p style="font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(26,26,26,0.3)">Ian & Ianna — 03 . 08 . 27</p>
+</footer>
+
+<script>
+function toggleMusic(){const m=document.getElementById('music'),b=document.getElementById('bars'),w=document.getElementById('soundWave');if(m.paused){m.play();b.style.display='flex';w.style.display='block'}else{m.pause();b.style.display='none';w.style.display='none'}}
+function updateCountdown(){const d=new Date('2027-03-08')-new Date(),c=document.getElementById('countdown');if(d<=0){c.innerHTML='<p class="serif" style="font-size:2rem">The Day Has Arrived</p>';return}const days=Math.floor(d/864e5),hrs=Math.floor(d%864e5/36e5),mins=Math.floor(d%36e5/6e4),secs=Math.floor(d%6e4/1e3);c.innerHTML=[['Days',days],['Hours',hrs],['Minutes',mins],['Seconds',secs]].map(([l,v])=>'<div style="text-align:center"><p class="serif" style="font-size:clamp(2rem,5vw,3.5rem);font-weight:300">'+String(v).padStart(2,'0')+'</p><p style="font-size:10px;letter-spacing:0.3em;text-transform:uppercase;margin-top:0.5rem;color:rgba(249,248,246,0.5)">'+l+'</p></div>').join('')}
+updateCountdown();setInterval(updateCountdown,1000);
+function submitRSVP(){document.getElementById('rsvpForm').style.display='none';document.getElementById('rsvpThanks').style.display='block'}
+</script>
+</body>
+</html>
